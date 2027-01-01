@@ -1,16 +1,8 @@
-<p align="center">
-  <h1>yt-trend-analytics</h1>
-  <p>Quota-aware YouTube Data API v3 analytics toolkit: velocity scoring, small-channel outlier detection &amp; metadata tag filtering.</p>
-</p>
+![0xSave / YT Trend Analytics](./.github/cover.svg)
 
-<p align="center">
-  <a href="https://github.com/0xSave-1/yt-trend-analytics/actions/workflows/ci.yml"><img src="https://github.com/0xSave-1/yt-trend-analytics/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <img src="https://img.shields.io/badge/python-3.11%20|%203.12-161b22?style=flat-square&logo=python&logoColor=3fb950" alt="Python" />
-  <img src="https://img.shields.io/badge/code%20style-ruff-161b22?style=flat-square" alt="Ruff" />
-  <img src="https://img.shields.io/badge/license-MIT-3fb950?style=flat-square" alt="MIT License" />
-</p>
+[Portfolio](https://0xsave-1.github.io/) · [GitHub](https://github.com/0xSave-1) · [Secret scan](https://github.com/0xSave-1/yt-trend-analytics/actions/workflows/secret-scan.yml) · [CI](https://github.com/0xSave-1/yt-trend-analytics/actions/workflows/ci.yml)
 
----
+Compare views per hour with channel size, filter metadata and track YouTube Data API usage.
 
 ## Pipeline Flow
 
